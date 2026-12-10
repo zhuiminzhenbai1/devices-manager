@@ -1,0 +1,11 @@
+id,name,type,location,status
+1,温度传感器-01,sensor,Lab201,online
+2,湿度传感器-01,sensor,Lab201,online
+3,继电器-02,actuator,Lab201,offline
+4,网关-01,gateway,Lab301,online
+5,电机驱动器-03,actuator,Lab202,error
+6,温度传感器-02,sensor,Lab202,online
+7,光照传感器-01,sensor,Lab301,offline
+8,网关-02,gateway,Lab202,online
+9,继电器-01,actuator,Lab202,online
+10,电流传感器-01,sensor,Lab201,error

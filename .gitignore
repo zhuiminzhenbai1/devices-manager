@@ -1,0 +1,15 @@
+# C++
+build/
+*.exe
+*.o
+*.obj
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/

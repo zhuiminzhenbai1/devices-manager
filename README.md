@@ -4,10 +4,13 @@
 
 ## 目录结构
 
-- data/     样例数据
-- scripts/  Python 脚本
-- docs/     学习记录
+* data/     样例数据
+* scripts/  Python 脚本
+* docs/     学习记录
 
 ## 运行
 
-（第 1 周结束后补充）
+&#x20;进度 
+
+第 1 周：环境 + 仓库 + C++ 骨架
+
